@@ -1,7 +1,7 @@
 {
-  "BTCUSDT": "neutral",
-  "ETHUSDT": "neutral",
-  "SOLUSDT": "neutral",
-  "XRPUSDT": "neutral",
+  "BTCUSDT": "short",
+  "ETHUSDT": "short",
+  "SOLUSDT": "short",
+  "XRPUSDT": "short",
   "BNBUSDT": "neutral"
 }
